@@ -1,80 +1,150 @@
 {
- "date": "2026-11-28",
- "date_label": "Saturday, Nov 28",
- "generated_at": "2026-11-28T21:21:59Z",
- "push": "76ers @ Rockets 5/10 7:30 - Embiid and James out, Philly on a back-to-back\nThunder @ Bucks 3/10 7:00 - Depleted OKC at a dreadful Bucks team\nMagic @ Wizards 3/10 4:00 - Banchero and Davis both out, thin watch",
+ "date": "2026-11-29",
+ "date_label": "Sunday, Nov 29",
+ "generated_at": "2026-11-29T21:22:03Z",
+ "push": "Celtics @ Spurs 8/10 3:00 - Spurs host a real contender, underway\nLakers @ Grizzlies 6/10 3:00 - Lakers face a banged-up Memphis roster\nHawks @ Knicks 5/10 5:00 - Champs host Hawks, McCollum is out",
  "games": [
+  {
+   "score": 8,
+   "spurs": true,
+   "away": {
+    "name": "Celtics",
+    "record": "12-7"
+   },
+   "home": {
+    "name": "Spurs",
+    "record": "16-4"
+   },
+   "tip": "Underway",
+   "notes": "Mitchell Robinson out for Boston. Wemby and the best record in the league host a real contender; the one game tonight that matters, should be competitive."
+  },
+  {
+   "score": 6,
+   "spurs": false,
+   "away": {
+    "name": "Lakers",
+    "record": "15-4"
+   },
+   "home": {
+    "name": "Grizzlies",
+    "record": "15-5"
+   },
+   "tip": "Underway",
+   "notes": "Memphis is missing Edey, Pippen, Jerami Grant and rookie Cameron Boozer. Lakers are the better team, so this leans toward a Lakers win."
+  },
   {
    "score": 5,
    "spurs": false,
    "away": {
-    "name": "76ers",
-    "record": "16-4"
+    "name": "Hawks",
+    "record": "12-6"
    },
    "home": {
-    "name": "Rockets",
-    "record": "14-5"
+    "name": "Knicks",
+    "record": "12-7"
    },
-   "tip": "7:30 PM",
-   "notes": "Embiid, James, Brown and Wade out for Philly, KCP questionable, and the Sixers are on a back-to-back. Houston is without Steven Adams but should win comfortably; Houston is the better watch."
+   "tip": "5:00 PM",
+   "notes": "McCollum out for Atlanta, Hart day-to-day for New York. Defending champs against a mid Hawks team, decent game but Knicks should be the better side."
   },
   {
-   "score": 3,
+   "score": 4,
    "spurs": false,
    "away": {
-    "name": "Thunder",
-    "record": "10-9"
+    "name": "Nuggets",
+    "record": "11-6"
    },
    "home": {
-    "name": "Bucks",
-    "record": "2-18"
+    "name": "Raptors",
+    "record": "7-11"
    },
-   "tip": "7:00 PM",
-   "notes": "Thunder are missing Holmgren, Jalen Williams, Wallace, Topic and Mara; Herro and Kuzma are out for Milwaukee. OKC is still the better team, so likely a Thunder win in a sloppy game."
+   "tip": "5:00 PM",
+   "notes": "Kawhi and Barrett out, Quickley questionable for Toronto. Jokic's Nuggets are a mid team, watch only if Toronto's young guys play; likely a Denver win."
   },
   {
    "score": 3,
    "spurs": false,
    "away": {
     "name": "Magic",
-    "record": "7-10"
+    "record": "8-10"
    },
    "home": {
-    "name": "Wizards",
-    "record": "7-12"
+    "name": "Pistons",
+    "record": "12-6"
    },
-   "tip": "4:00 PM",
-   "notes": "Banchero, Black and Porter out for Orlando; Anthony Davis out for Washington. Two short-handed teams, a mid Magic squad and a young Wizards group; skip unless you like the kids."
+   "tip": "5:00 PM",
+   "notes": "Banchero out for Orlando, Cade Cunningham and Duren out for Detroit. Two short-handed rosters, skip it."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Pelicans",
+    "record": "6-14"
+   },
+   "home": {
+    "name": "Trail Blazers",
+    "record": "13-6"
+   },
+   "tip": "5:00 PM",
+   "notes": "Zion questionable; Lillard out and Morant questionable for Portland. Likely a Portland win, only worth it if Zion and Morant both play."
   },
   {
    "score": 2,
    "spurs": false,
    "away": {
-    "name": "Pacers",
-    "record": "6-13"
+    "name": "Heat",
+    "record": "11-7"
    },
    "home": {
-    "name": "Bulls",
-    "record": "6-12"
+    "name": "Cavaliers",
+    "record": "9-10"
    },
-   "tip": "7:00 PM",
-   "notes": "Haliburton out, McConnell questionable for Indiana on a back-to-back; Powell out and Giddey questionable for Chicago. Two bad teams, but it should be close."
+   "tip": "Underway",
+   "notes": "Mobley out for Cleveland. Giannis is available for Miami, but this is two middling teams and a pass."
   },
   {
    "score": 2,
    "spurs": false,
    "away": {
-    "name": "Nets",
+    "name": "Clippers",
     "record": "4-14"
    },
    "home": {
-    "name": "Hornets",
-    "record": "4-13"
+    "name": "Warriors",
+    "record": "10-9"
    },
-   "tip": "5:00 PM",
-   "notes": "Knueppel and Schroder out for Charlotte; Wagner and Traore out for Brooklyn, which is on a back-to-back. Two bottom-feeders, nothing to watch."
+   "tip": "7:30 PM",
+   "notes": "Curry, Butler and Moody out for Golden State, Beal out for LA. Six straight Clippers losses, nothing to see without Curry."
+  },
+  {
+   "score": 2,
+   "spurs": false,
+   "away": {
+    "name": "Timberwolves",
+    "record": "14-6"
+   },
+   "home": {
+    "name": "Kings",
+    "record": "2-16"
+   },
+   "tip": "8:00 PM",
+   "notes": "Edwards and LaMelo out, Gobert questionable for Minnesota; LaVine out for Sacramento. Short-handed Wolves against a bad Kings team, skip it."
+  },
+  {
+   "score": 1,
+   "spurs": false,
+   "away": {
+    "name": "Suns",
+    "record": "9-9"
+   },
+   "home": {
+    "name": "Jazz",
+    "record": "3-17"
+   },
+   "tip": "4:00 PM",
+   "notes": "Markkanen and Jaren Jackson Jr. out for Utah, Mark Williams out for Phoenix. Two bad teams, skip it."
   }
  ],
  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard, ESPN injuries, official NBA injury report 04:15 PM ET, SI preseason odds"
+ "sources": "ESPN scoreboard and injuries, official NBA injury report (4:00 PM ET snapshot), tiers.json, Yahoo/web search for Curry status"
 }
