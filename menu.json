@@ -1,108 +1,122 @@
 {
- "date": "2026-11-30",
- "date_label": "Monday, Nov 30",
- "generated_at": "2026-11-30T21:21:54Z",
- "push": "Spurs @ Bucks 4/10 7:00 - Wemby, Harper out, Spurs on back-to-back\nLakers @ Rockets 8/10 6:30 - West heavyweights clash, Lakers on back-to-back\nCeltics @ Mavericks 7/10 7:00 - Flagg versus tired Celtics, George resting",
+ "date": "2026-12-01",
+ "date_label": "Tuesday, Dec 01",
+ "generated_at": "2026-12-01T21:21:22.300324Z",
+ "push": "Wolves @ Blazers 6/10 10:00 - Edwards and LaMelo out, still close\nGrizzlies @ 76ers 6/10 6:00 - Short-handed, but a tight spread\nRaptors @ Rockets 5/10 7:30 - Rockets on a back-to-back, VanVleet out",
  "games": [
   {
-   "score": 8,
+   "score": 6,
    "spurs": false,
    "away": {
-    "name": "Lakers",
-    "record": "16-4"
+    "name": "Timberwolves",
+    "record": "15-6"
+   },
+   "home": {
+    "name": "Trail Blazers",
+    "record": "14-6"
+   },
+   "tip": "10:00 PM",
+   "notes": "Edwards and LaMelo Ball out for Minnesota; Lillard and Sharpe out and Avdija questionable for Portland. Depleted but the two best records here, should be close."
+  },
+  {
+   "score": 6,
+   "spurs": false,
+   "away": {
+    "name": "Grizzlies",
+    "record": "15-6"
+   },
+   "home": {
+    "name": "76ers",
+    "record": "16-5"
+   },
+   "tip": "6:00 PM",
+   "notes": "Edey, Grant and Boozer out for Memphis; Jaylen Brown and Wade out for Philly, Stewart questionable. Two thinned rosters, should be competitive."
+  },
+  {
+   "score": 5,
+   "spurs": false,
+   "away": {
+    "name": "Raptors",
+    "record": "8-11"
    },
    "home": {
     "name": "Rockets",
-    "record": "15-5"
+    "record": "16-5"
    },
-   "tip": "6:30 PM",
-   "notes": "Both healthy apart from Crawford for Houston. Two of the West's best teams, and the best test on the board, though the Lakers are on a back-to-back. Should be close."
+   "tip": "7:30 PM",
+   "notes": "VanVleet out for Houston, who are on the second night of a back-to-back; Kawhi and Barrett out for Toronto. Rockets still should win, Graves questionable."
   },
   {
-   "score": 7,
+   "score": 4,
    "spurs": false,
    "away": {
-    "name": "Celtics",
+    "name": "Hawks",
+    "record": "13-6"
+   },
+   "home": {
+    "name": "Heat",
+    "record": "12-7"
+   },
+   "tip": "6:30 PM",
+   "notes": "McCollum out and Alexander-Walker questionable for Atlanta; Giannis probable for Miami. Two middling teams, Giannis is the only real draw."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Knicks",
     "record": "12-8"
    },
    "home": {
-    "name": "Mavericks",
-    "record": "12-7"
+    "name": "Bulls",
+    "record": "7-12"
    },
    "tip": "7:00 PM",
-   "notes": "Paul George rests and Mitchell Robinson is questionable; Dallas is without Lively and Caleb Martin is doubtful. Cooper Flagg against Tatum and Brown, Boston on a back-to-back. Should be tight."
+   "notes": "Hart, Clarkson and Drummond out for the champs; Powell out for Chicago. Knicks should cruise, likely blowout."
   },
   {
-   "score": 4,
-   "spurs": true,
-   "away": {
-    "name": "Spurs",
-    "record": "17-4"
-   },
-   "home": {
-    "name": "Bucks",
-    "record": "3-18"
-   },
-   "tip": "7:00 PM",
-   "notes": "Wembanyama and Harper out, Keldon Johnson questionable; Milwaukee lacks Turner. Spurs on a back-to-back against the league's worst, so the reason to watch is the depth guys. Likely a Spurs win, just not much fun."
-  },
-  {
-   "score": 4,
+   "score": 2,
    "spurs": false,
    "away": {
-    "name": "Nuggets",
-    "record": "11-7"
+    "name": "Pacers",
+    "record": "6-14"
    },
    "home": {
-    "name": "Pistons",
-    "record": "12-7"
+    "name": "Cavaliers",
+    "record": "9-11"
    },
    "tip": "6:00 PM",
-   "notes": "Cade and Duren out for Detroit; Murray, Gordon, DeRozan and Braun all questionable for Denver. Jokic carries a thin night for both teams, both on a back-to-back. Competitive but not appointment viewing."
+   "notes": "Mobley out for Cleveland, Haliburton probable and McConnell questionable for Indiana. Two middling teams, skip."
   },
   {
-   "score": 3,
+   "score": 2,
    "spurs": false,
    "away": {
-    "name": "Thunder",
-    "record": "10-10"
+    "name": "Jazz",
+    "record": "4-17"
    },
    "home": {
-    "name": "Nets",
-    "record": "5-14"
+    "name": "Warriors",
+    "record": "11-9"
    },
-   "tip": "6:30 PM",
-   "notes": "Jalen Williams, Holmgren, Wallace, Mara and Jaylin Williams out for OKC; Wagner out for Brooklyn. Shorthanded Thunder against a bad Nets team, likely a one-sided OKC win."
-  },
-  {
-   "score": 3,
-   "spurs": false,
-   "away": {
-    "name": "Wizards",
-    "record": "7-13"
-   },
-   "home": {
-    "name": "Hornets",
-    "record": "4-14"
-   },
-   "tip": "6:00 PM",
-   "notes": "Knueppel and Schroder out for Charlotte, Vukcevic out for Washington. Two losing teams, only worth it if you want to see the young Wizards. Skip."
+   "tip": "9:00 PM",
+   "notes": "Curry, Butler and Porzingis out for Golden State; Markkanen out for Utah. Dull matchup, Warriors should win but nothing to see."
   },
   {
    "score": 1,
    "spurs": false,
    "away": {
-    "name": "Pelicans",
-    "record": "6-15"
+    "name": "Clippers",
+    "record": "4-15"
    },
    "home": {
-    "name": "Kings",
-    "record": "2-17"
+    "name": "Suns",
+    "record": "9-10"
    },
-   "tip": "9:00 PM",
-   "notes": "Trey Murphy, Herbert Jones and Missi out for New Orleans, LaVine and Simmons out for Sacramento. Two bad teams on a back-to-back, late tip. Skip."
+   "tip": "8:00 PM",
+   "notes": "Beal out for LA, Mark Williams out for Phoenix. Two bad, boring teams, skip it."
   }
  ],
- "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard and injuries JSON, official NBA injury report (Nov 30, 4:15 PM ET snapshot)"
+ "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic, Warriors | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: Warriors contender to mid for today (Curry out with oblique tear, Butler out until at least January, Porzingis away)",
+ "sources": "ESPN scoreboard and injuries API, official NBA injury report (4:15 PM ET snapshot, Dec 1), tiers.json"
 }
