@@ -1,52 +1,38 @@
 {
- "date": "2026-12-03",
- "date_label": "Thursday, Dec 03",
- "generated_at": "2026-12-03T21:20:59.559066Z",
- "push": "Wizards @ Heat 4/10 6:30 - Giannis plays, but likely a Heat win\nJazz @ Trail Blazers 3/10 9:00 - Both teams depleted, Blazers still favored\nCavaliers @ Bulls 2/10 7:00 - Two middling teams, Harden questionable",
+ "date": "2026-12-04",
+ "date_label": "Friday, Dec 04",
+ "generated_at": "2026-12-04T21:20:54Z",
+ "push": "Spurs @ Mavericks 7/10 8:30 - Wemby vs Flagg, Mavs thin\n76ers @ Hawks 5/10 6:00 - Brown out, tight line but Hawks mid",
  "games": [
   {
-   "score": 4,
-   "spurs": false,
+   "score": 7,
+   "spurs": true,
    "away": {
-    "name": "Wizards",
-    "record": "7-14"
+    "name": "Spurs",
+    "record": "18-5"
    },
    "home": {
-    "name": "Heat",
-    "record": "13-7"
+    "name": "Mavericks",
+    "record": "12-9"
    },
-   "tip": "6:30 PM",
-   "notes": "Giannis Antetokounmpo is listed available for Miami; Vukcevic is out for Washington. Young Wizards are a fine watch, but the Heat are the better team at home, likely comfortable."
+   "tip": "8:30 PM",
+   "notes": "Quaintance and Harris out for San Antonio. Caleb Martin and Sasser doubtful, Lawal questionable for Dallas. Wemby and the 18-5 Spurs against Flagg's Mavs, Spurs should win but Dallas has a fun young core."
   },
   {
-   "score": 3,
+   "score": 5,
    "spurs": false,
    "away": {
-    "name": "Jazz",
-    "record": "5-17"
+    "name": "76ers",
+    "record": "18-5"
    },
    "home": {
-    "name": "Trail Blazers",
-    "record": "14-7"
+    "name": "Hawks",
+    "record": "13-8"
    },
-   "tip": "9:00 PM",
-   "notes": "Lillard and Sharpe are out for Portland; Markkanen and Jaren Jackson Jr. are out for Utah. Two shorthanded rosters, Blazers should win, skip unless you need late-night ball."
-  },
-  {
-   "score": 2,
-   "spurs": false,
-   "away": {
-    "name": "Cavaliers",
-    "record": "9-12"
-   },
-   "home": {
-    "name": "Bulls",
-    "record": "8-12"
-   },
-   "tip": "7:00 PM",
-   "notes": "Harden questionable with illness and Mobley out for Cleveland; Powell and Caleb Wilson out for Chicago. Two middling teams, skip."
+   "tip": "6:00 PM",
+   "notes": "Jaylen Brown and Dean Wade out for Philadelphia; McCollum out for Atlanta. Sixers are the better team but short-handed against a middling Hawks group, should be close but not must-watch."
   }
  ],
  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard and injuries JSON, official NBA injury report 04:15 PM ET, tiers.json"
+ "sources": "ESPN scoreboard and injuries API, official NBA injury report 4:15 PM ET snapshot"
 }
