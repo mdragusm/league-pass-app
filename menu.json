@@ -1,38 +1,108 @@
 {
- "date": "2026-12-05",
- "date_label": "Saturday, Dec 05",
- "generated_at": "2026-12-05T21:21:13Z",
- "push": "Celtics @ Pistons 6/10 6:30 - Cup game, Cade and Duren out\nGrizzlies @ Trail Blazers 5/10 9:00 - Morant's Blazers short-handed, young and watchable",
+ "date": "2026-12-06",
+ "date_label": "Sunday, Dec 06",
+ "generated_at": "2026-12-06T21:20:57.556082Z",
+ "push": "Lakers @ Thunder 7/10 6:00 - 17-5 Lakers vs a banged-up OKC\nWizards @ Knicks 4/10 5:00 - Anunoby questionable, Wizards short-handed\nSuns @ Rockets 3/10 underway - Rockets already pulling away",
  "games": [
   {
-   "score": 6,
+   "score": 7,
    "spurs": false,
    "away": {
-    "name": "Celtics",
-    "record": "14-8"
+    "name": "Lakers",
+    "record": "17-5"
    },
    "home": {
-    "name": "Pistons",
-    "record": "14-7"
+    "name": "Thunder",
+    "record": "11-11"
    },
-   "tip": "6:30 PM",
-   "notes": "Cade Cunningham and Jalen Duren out for Detroit; Boston is healthy with Tatum. Cup quarterfinal adds stakes, but the Celtics should be favored comfortably over a depleted Pistons team."
+   "tip": "6:00 PM",
+   "notes": "Thunder missing Holmgren, Jalen Williams and Wallace, but Lakers are healthy. Best game on the board, should be close at home for OKC."
   },
   {
-   "score": 5,
+   "score": 4,
    "spurs": false,
    "away": {
-    "name": "Grizzlies",
-    "record": "15-8"
+    "name": "Wizards",
+    "record": "7-15"
    },
    "home": {
-    "name": "Trail Blazers",
-    "record": "15-7"
+    "name": "Knicks",
+    "record": "12-10"
    },
-   "tip": "9:00 PM",
-   "notes": "Lillard, Holiday and Sharpe out for Portland; Boozer, Jerami Grant and GG Jackson out for Memphis. Morant, Avdija and Clingan against Edey and Coward, should be close but short on stars."
+   "tip": "5:00 PM",
+   "notes": "Anunoby questionable for the champs; Wizards without Ayton and Vukcevic. Knicks should win, Wizards are only a curiosity."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Suns",
+    "record": "10-11"
+   },
+   "home": {
+    "name": "Rockets",
+    "record": "17-5"
+   },
+   "tip": "Underway",
+   "notes": "Murray and Mark Williams out for Phoenix. Rockets are up double digits early, likely blowout."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Clippers",
+    "record": "5-16"
+   },
+   "home": {
+    "name": "Timberwolves",
+    "record": "17-6"
+   },
+   "tip": "6:00 PM",
+   "notes": "Edwards, Ball and Clark out for Minnesota; Beal out for LA. Wolves should win, but a bad team versus a short-handed one."
+  },
+  {
+   "score": 2,
+   "spurs": false,
+   "away": {
+    "name": "Kings",
+    "record": "2-19"
+   },
+   "home": {
+    "name": "Nuggets",
+    "record": "11-9"
+   },
+   "tip": "8:00 PM",
+   "notes": "LaVine and Simmons out for Sacramento. Two-win team on the road, likely blowout."
+  },
+  {
+   "score": 2,
+   "spurs": false,
+   "away": {
+    "name": "Magic",
+    "record": "10-10"
+   },
+   "home": {
+    "name": "Cavaliers",
+    "record": "10-12"
+   },
+   "tip": "5:00 PM",
+   "notes": "Banchero and Isaac out for Orlando, Mobley out and Allen questionable for Cleveland. Two middling teams, skip."
+  },
+  {
+   "score": 1,
+   "spurs": false,
+   "away": {
+    "name": "Bucks",
+    "record": "5-18"
+   },
+   "home": {
+    "name": "Jazz",
+    "record": "5-18"
+   },
+   "tip": "4:00 PM",
+   "notes": "Turner out for Milwaukee; Markkanen and Jaren Jackson Jr. out for Utah. Two 5-18 teams, nothing here."
   }
  ],
  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard, ESPN injuries, ESPN rosters, official NBA injury report (12/05/26 04:15 PM ET), Kalshi/Squawka odds via web search, BSJ/TalkBasket"
+ "sources": "ESPN scoreboard and injuries API, official NBA injury report 4:15 PM ET snapshot, tiers.json"
 }
