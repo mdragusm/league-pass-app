@@ -1,66 +1,38 @@
 {
- "date": "2026-12-07",
- "date_label": "Monday, Dec 07",
- "generated_at": "2026-12-07T21:21:06.864097+00:00",
- "push": "Warriors @ Pelicans 4/10 7:00 - Curry questionable, otherwise skippable night\nHeat @ Pacers 3/10 6:00 - Giannis questionable, two mid teams\nHornets @ Raptors 3/10 6:30 - Kawhi and Knueppel out, meh",
+ "date": "2026-12-08",
+ "date_label": "Tuesday, Dec 08",
+ "generated_at": "2026-12-08T21:20:50.987638+00:00",
+ "push": "Spurs @ Grizzlies 6/10 8:30 - Spurs 19-5, Memphis banged up\nCeltics @ Hawks 5/10 6:00 - Hawks without McCollum and Dort",
  "games": [
   {
-   "score": 4,
-   "spurs": false,
+   "score": 6,
+   "spurs": true,
    "away": {
-    "name": "Warriors",
-    "record": "11-10"
+    "name": "Spurs",
+    "record": "19-5"
    },
    "home": {
-    "name": "Pelicans",
-    "record": "7-16"
+    "name": "Grizzlies",
+    "record": "16-8"
    },
-   "tip": "7:00 PM",
-   "notes": "Curry questionable; Butler, Porzingis, Moody and Payton out. Pelicans without Mathurin and Matkovic. Only worth it if Curry plays; Warriors should win a so-so game."
+   "tip": "8:30 PM",
+   "notes": "Kornet and Tobias Harris out for San Antonio; Jerome and Boozer out, Grant, Coward and Pippen questionable for Memphis. Spurs are the better, deeper team, likely a Spurs win."
   },
   {
-   "score": 3,
+   "score": 5,
    "spurs": false,
    "away": {
-    "name": "Heat",
-    "record": "14-7"
+    "name": "Celtics",
+    "record": "15-8"
    },
    "home": {
-    "name": "Pacers",
-    "record": "8-14"
+    "name": "Hawks",
+    "record": "14-8"
    },
    "tip": "6:00 PM",
-   "notes": "Giannis questionable for Miami; Pacers thin without Sheppard and Jackson. Two mid teams, only Giannis makes it interesting."
-  },
-  {
-   "score": 3,
-   "spurs": false,
-   "away": {
-    "name": "Hornets",
-    "record": "5-15"
-   },
-   "home": {
-    "name": "Raptors",
-    "record": "8-13"
-   },
-   "tip": "6:30 PM",
-   "notes": "Kawhi and Trayce Jackson-Davis out, Barrett questionable for Toronto; Knueppel out, Coby White questionable for Charlotte. Raptors should win, likely dull."
-  },
-  {
-   "score": 2,
-   "spurs": false,
-   "away": {
-    "name": "Nets",
-    "record": "6-15"
-   },
-   "home": {
-    "name": "Bulls",
-    "record": "8-13"
-   },
-   "tip": "7:00 PM",
-   "notes": "Powell and Caleb Wilson out for Chicago; Wagner and Traore out for Brooklyn. Two bad teams, skip."
+   "notes": "McCollum and Dort out for Atlanta. Celtics are the better team and should win, but a mid Hawks team keeps this from being a must-watch."
   }
  ],
  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard and injuries API, tiers.json, official NBA injury report 4:15 PM ET snapshot"
+ "sources": "ESPN scoreboard, ESPN injuries, official NBA injury report 4:15 PM ET snapshot, tiers.json"
 }
