@@ -1,38 +1,9 @@
 {
- "date": "2026-12-08",
- "date_label": "Tuesday, Dec 08",
- "generated_at": "2026-12-08T21:20:50.987638+00:00",
- "push": "Spurs @ Grizzlies 6/10 8:30 - Spurs 19-5, Memphis banged up\nCeltics @ Hawks 5/10 6:00 - Hawks without McCollum and Dort",
- "games": [
-  {
-   "score": 6,
-   "spurs": true,
-   "away": {
-    "name": "Spurs",
-    "record": "19-5"
-   },
-   "home": {
-    "name": "Grizzlies",
-    "record": "16-8"
-   },
-   "tip": "8:30 PM",
-   "notes": "Kornet and Tobias Harris out for San Antonio; Jerome and Boozer out, Grant, Coward and Pippen questionable for Memphis. Spurs are the better, deeper team, likely a Spurs win."
-  },
-  {
-   "score": 5,
-   "spurs": false,
-   "away": {
-    "name": "Celtics",
-    "record": "15-8"
-   },
-   "home": {
-    "name": "Hawks",
-    "record": "14-8"
-   },
-   "tip": "6:00 PM",
-   "notes": "McCollum and Dort out for Atlanta. Celtics are the better team and should win, but a mid Hawks team keeps this from being a must-watch."
-  }
- ],
- "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard, ESPN injuries, official NBA injury report 4:15 PM ET snapshot, tiers.json"
+  "date": "2026-12-09",
+  "date_label": "Wednesday, Dec 09",
+  "generated_at": "2026-12-09T21:20:53Z",
+  "push": "No NBA games tonight. Next: Thu Dec 10 (13 games)",
+  "games": [],
+  "tiers": "No games tonight, tiers unchanged from tiers.json | Tier moves: none",
+  "sources": "ESPN scoreboard JSON, WebSearch (nba.com Starting 5, Yahoo Sports)"
 }
