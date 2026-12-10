@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
   "date_label": "Thursday, Dec 10",
-  "generated_at": "2026-12-10T21:21:23Z",
-  "push": "Nuggets @ Warriors 7/10 9:00 - Curry vs Jokic, should be close\nPistons @ 76ers 5/10 6:00 - Cade and Brown out, still competitive\nBlazers @ Mavs 5/10 7:00 - Lillard out, Mavs host short-handed Portland",
+  "generated_at": "2026-12-10T21:52:54Z",
+  "push": "Nuggets @ Warriors 6/10 9:00 - Curry vs Jokic, should stay close\nCavaliers @ Heat 5/10 6:30 - Hot Heat, Giannis questionable\nPistons @ 76ers 5/10 6:00 - Cade and Brown out, still competitive",
   "games": [
     {
-      "score": 7,
+      "score": 6,
       "spurs": false,
       "away": {
         "name": "Nuggets",
@@ -16,7 +16,21 @@
         "record": "12-10"
       },
       "tip": "9:00 PM",
-      "notes": "Butler and Porzingis are out for Golden State, but Curry and Jokic make this the best duel on the slate. Should be close, both sides healthy at the top."
+      "notes": "Curry vs Jokic is the one real star duel tonight. Golden State is short without Butler and Porzingis and has been sliding, but it should stay close."
+    },
+    {
+      "score": 5,
+      "spurs": false,
+      "away": {
+        "name": "Cavaliers",
+        "record": "10-13"
+      },
+      "home": {
+        "name": "Heat",
+        "record": "14-8"
+      },
+      "tip": "6:30 PM",
+      "notes": "Miami has been the hottest team in the East lately and Giannis is questionable. Cleveland is missing Porter and Thomas. Worth it if Giannis plays."
     },
     {
       "score": 5,
@@ -30,10 +44,10 @@
         "record": "18-6"
       },
       "tip": "6:00 PM",
-      "notes": "Cade Cunningham, Duren and Jaylen Brown all out. Two shorthanded teams, but the 76ers are still the better side at home; should be competitive."
+      "notes": "Cade, Duren and Jaylen Brown all out, so the star power is gutted. Philly has been steady and plays well at home; a competitive, grindy game."
     },
     {
-      "score": 5,
+      "score": 4,
       "spurs": false,
       "away": {
         "name": "Trail Blazers",
@@ -44,7 +58,7 @@
         "record": "12-10"
       },
       "tip": "7:00 PM",
-      "notes": "Lillard, Holiday and Sharpe out for Portland; Clayton and Washington questionable for Dallas. Young teams, but a patchy night for talent."
+      "notes": "Lillard, Holiday and Sharpe out for Portland; Clayton and Washington questionable for Dallas. Young teams, but Dallas has been poor lately."
     },
     {
       "score": 4,
@@ -58,24 +72,10 @@
         "record": "8-15"
       },
       "tip": "6:00 PM",
-      "notes": "Dybantsa questionable for Washington, the main reason to tune in. Pacers are mid and thin; Wizards are young but struggling."
+      "notes": "Haliburton is back on a minutes ramp-up and Dybantsa is questionable, so there are two guys worth watching. Both teams are still shaky."
     },
     {
-      "score": 4,
-      "spurs": false,
-      "away": {
-        "name": "Knicks",
-        "record": "12-11"
-      },
-      "home": {
-        "name": "Hornets",
-        "record": "5-16"
-      },
-      "tip": "6:00 PM",
-      "notes": "Anunoby doubtful and Clarkson out for the struggling champs; Knueppel out for Charlotte. Knicks should win, but not much fun."
-    },
-    {
-      "score": 4,
+      "score": 3,
       "spurs": false,
       "away": {
         "name": "Thunder",
@@ -86,21 +86,21 @@
         "record": "10-12"
       },
       "tip": "8:00 PM",
-      "notes": "Holmgren, Jalen Williams, Wallace and Sorber out. Shai carries a banged-up Thunder at Phoenix; Kennard questionable. Closer than it should be."
+      "notes": "Holmgren, Jalen Williams, Wallace and Sorber out. Shai carries a Thunder team that has fallen off badly; Kennard questionable for Phoenix."
     },
     {
       "score": 3,
       "spurs": false,
       "away": {
-        "name": "Heat",
-        "record": "14-8"
+        "name": "Knicks",
+        "record": "12-11"
       },
       "home": {
-        "name": "Cavaliers",
-        "record": "10-13"
+        "name": "Hornets",
+        "record": "5-16"
       },
-      "tip": "6:30 PM",
-      "notes": "Giannis questionable for Miami; Cleveland missing key bench pieces. Two mid teams, only worth it if Giannis plays."
+      "tip": "6:00 PM",
+      "notes": "Anunoby doubtful and Clarkson out for a Knicks team in a skid. Knueppel out for Charlotte. Knicks should win, but it is not fun."
     },
     {
       "score": 3,
@@ -114,7 +114,7 @@
         "record": "18-5"
       },
       "tip": "9:00 PM",
-      "notes": "Luka is out, so no star showcase. Lakers should handle a Jazz team missing Markkanen if he sits; likely comfortable."
+      "notes": "Luka is out, so no star showcase for the Lakers. Markkanen questionable for Utah. Likely a comfortable Lakers win."
     },
     {
       "score": 3,
@@ -128,10 +128,24 @@
         "record": "5-17"
       },
       "tip": "9:30 PM",
-      "notes": "Rockets are a real contender, the Clippers are a bad team without Beal. Likely blowout."
+      "notes": "Houston is one of the best teams in the league right now; the Clippers are bad and without Beal. Likely blowout, watch Houston's defense."
     },
     {
       "score": 3,
+      "spurs": false,
+      "away": {
+        "name": "Bulls",
+        "record": "8-14"
+      },
+      "home": {
+        "name": "Magic",
+        "record": "11-10"
+      },
+      "tip": "6:00 PM",
+      "notes": "Banchero and Isaac out for Orlando, Caleb Wilson out for Chicago. Two middling teams with nothing to chase."
+    },
+    {
+      "score": 2,
       "spurs": false,
       "away": {
         "name": "Raptors",
@@ -142,7 +156,7 @@
         "record": "5-19"
       },
       "tip": "7:00 PM",
-      "notes": "Barrett questionable and Kawhi in the G League for Toronto; Bucks missing Turner and Trent. Young Raptors against a dismal Milwaukee."
+      "notes": "Barrett questionable and Kawhi in the G League for Toronto; Turner and Trent out for Milwaukee. A young team against a dismal one."
     },
     {
       "score": 2,
@@ -156,21 +170,7 @@
         "record": "2-20"
       },
       "tip": "9:00 PM",
-      "notes": "No Edwards or LaMelo for Minnesota, no LaVine for Sacramento. Great team, terrible opponent, likely blowout."
-    },
-    {
-      "score": 2,
-      "spurs": false,
-      "away": {
-        "name": "Bulls",
-        "record": "8-14"
-      },
-      "home": {
-        "name": "Magic",
-        "record": "11-10"
-      },
-      "tip": "6:00 PM",
-      "notes": "Banchero and Isaac out for Orlando, Caleb Wilson out for Chicago. Two middling teams with nothing to chase."
+      "notes": "No Edwards or LaMelo for Minnesota, no LaVine for Sacramento. A very good team against the worst in the league; likely blowout."
     },
     {
       "score": 1,
@@ -187,6 +187,6 @@
       "notes": "Mathurin, Jordan and Matkovic questionable for New Orleans; Wagner out for Brooklyn. Two bad teams, skip."
     }
   ],
-  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
-  "sources": "ESPN scoreboard and injuries JSON, official NBA injury report (Dec 10, 4:15 PM ET snapshot), TheSpread/DraftKings/SI championship odds via search"
+  "tiers": "Contender: Spurs, Rockets, Timberwolves, 76ers, Celtics, Lakers, Knicks, Heat | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Pacers, Nuggets, Hawks, Magic, Thunder, Warriors, Suns | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Hornets, Nets, Jazz | Tier moves: Warriors to Mid (Butler and Porzingis out, collapsed over the last 4 weeks); Thunder to Mid (Holmgren, J. Williams, Wallace, Sorber out, 3-8 in last 11); Heat to Contender (hot run, Giannis); Suns to Mid (steady, not tanking)",
+  "sources": "ESPN scoreboards Nov 12-Dec 9 (4-week results and margins), ESPN injuries, official NBA injury report (Dec 10, 4:15 PM ET), championship odds via search, Haliburton return reports"
 }
