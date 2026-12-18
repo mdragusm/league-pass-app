@@ -1,52 +1,178 @@
 {
- "date": "2026-12-17",
- "date_label": "Thursday, Dec 17",
- "generated_at": "2026-12-17T21:21:21Z",
- "push": "Mavericks @ 76ers 5/10 6:00 - Irving out, Brown questionable, Dallas on back-to-back\nHawks @ Nuggets 3/10 8:00 - Jokic carries a depleted mid matchup\nTrail Blazers @ Pacers 2/10 6:00 - Lillard, Haliburton out, nothing to see",
+ "date": "2026-12-18",
+ "date_label": "Friday, Dec 18",
+ "generated_at": "2026-12-18T21:21:25Z",
+ "push": "Bulls @ Spurs 4/10 7:00 - Wemby and Spurs should cruise\nLakers @ Wolves 8/10 7:00 - Luka questionable, Edwards out, close\nRockets @ Grizzlies 7/10 7:00 - Contender versus fun, should be tight",
  "games": [
+  {
+   "score": 8,
+   "spurs": false,
+   "away": {
+    "name": "Lakers",
+    "record": "20-6"
+   },
+   "home": {
+    "name": "Timberwolves",
+    "record": "20-8"
+   },
+   "tip": "7:00 PM",
+   "notes": "Edwards out for Minnesota, Luka questionable with a calf bruise. Two 20-win teams, home Wolves a slight favorite; should be close if Luka plays."
+  },
+  {
+   "score": 7,
+   "spurs": false,
+   "away": {
+    "name": "Rockets",
+    "record": "20-7"
+   },
+   "home": {
+    "name": "Grizzlies",
+    "record": "19-9"
+   },
+   "tip": "7:00 PM",
+   "notes": "Steven Adams questionable; Memphis missing Jackson, Lopez, Jerome, Boozer, Post doubtful. Contender vs fun Grizzlies should be fairly tight, thin Memphis depth is the worry."
+  },
   {
    "score": 5,
    "spurs": false,
    "away": {
-    "name": "Mavericks",
-    "record": "15-10"
+    "name": "Warriors",
+    "record": "14-12"
    },
    "home": {
-    "name": "76ers",
-    "record": "18-9"
+    "name": "Raptors",
+    "record": "10-16"
    },
    "tip": "6:00 PM",
-   "notes": "Irving, Washington and Lively out for Dallas on a back-to-back; Brown and Wade questionable for Philly. Embiid, Maxey and Brown should still win comfortably."
+   "notes": "Curry questionable, Butler and Draymond out; Raptors without Barnes and Kawhi, Battle questionable. Curry's status decides if this is worth it."
+  },
+  {
+   "score": 4,
+   "spurs": true,
+   "away": {
+    "name": "Bulls",
+    "record": "11-15"
+   },
+   "home": {
+    "name": "Spurs",
+    "record": "23-5"
+   },
+   "tip": "7:00 PM",
+   "notes": "Fox and Keldon Johnson out, but Wemby and a rolling Spurs team should handle a bad Bulls squad. Likely blowout."
+  },
+  {
+   "score": 4,
+   "spurs": false,
+   "away": {
+    "name": "Thunder",
+    "record": "14-12"
+   },
+   "home": {
+    "name": "Hornets",
+    "record": "8-17"
+   },
+   "tip": "6:00 PM",
+   "notes": "Holmgren out for OKC; Knueppel and Coby White out for Charlotte. Thunder should win, but both rosters are depleted."
   },
   {
    "score": 3,
    "spurs": false,
    "away": {
-    "name": "Hawks",
-    "record": "15-10"
+    "name": "Knicks",
+    "record": "15-12"
    },
    "home": {
-    "name": "Nuggets",
-    "record": "14-10"
+    "name": "Wizards",
+    "record": "9-18"
    },
-   "tip": "8:00 PM",
-   "notes": "Jalen Johnson and McCollum out for Atlanta; three Denver rotation players held out with trades pending. Jokic is the only real draw in a mid vs mid game."
+   "tip": "6:00 PM",
+   "notes": "Clarkson, Diawara, McBride out for the champs; Sarr questionable for Washington. Knicks should win comfortably, likely a dull one."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Cavaliers",
+    "record": "11-16"
+   },
+   "home": {
+    "name": "Pistons",
+    "record": "15-11"
+   },
+   "tip": "6:30 PM",
+   "notes": "Cade Cunningham out and Isaiah Joe questionable for Detroit. Mid Cavs against a hobbled young team, could be close but short on star power."
   },
   {
    "score": 2,
    "spurs": false,
    "away": {
-    "name": "Trail Blazers",
-    "record": "15-11"
+    "name": "Jazz",
+    "record": "7-21"
    },
    "home": {
-    "name": "Pacers",
-    "record": "11-15"
+    "name": "Celtics",
+    "record": "19-8"
    },
-   "tip": "6:00 PM",
-   "notes": "Lillard, Sharpe out and Holiday doubtful for Portland; Haliburton out for Indiana, McConnell questionable, Pacers on a back-to-back. Two banged-up teams, skip it."
+   "tip": "6:30 PM",
+   "notes": "Boston far better, Utah thin. Likely blowout, skip."
+  },
+  {
+   "score": 2,
+   "spurs": false,
+   "away": {
+    "name": "Magic",
+    "record": "13-12"
+   },
+   "home": {
+    "name": "Nets",
+    "record": "9-17"
+   },
+   "tip": "6:30 PM",
+   "notes": "Banchero, Franz Wagner and Isaac all out for Orlando; Demin questionable for Brooklyn. Two limited teams, skip."
+  },
+  {
+   "score": 2,
+   "spurs": false,
+   "away": {
+    "name": "Clippers",
+    "record": "5-20"
+   },
+   "home": {
+    "name": "Heat",
+    "record": "17-9"
+   },
+   "tip": "7:00 PM",
+   "notes": "Beal out for LA, Davion Mitchell doubtful for Miami. Bad Clippers against a mid Heat team, likely blowout."
+  },
+  {
+   "score": 1,
+   "spurs": false,
+   "away": {
+    "name": "Suns",
+    "record": "12-14"
+   },
+   "home": {
+    "name": "Bucks",
+    "record": "5-23"
+   },
+   "tip": "7:00 PM",
+   "notes": "Suns missing Gillespie and Peat, Kennard questionable; Bucks have Herro and LeVert questionable. Two bad teams, skip."
+  },
+  {
+   "score": 1,
+   "spurs": false,
+   "away": {
+    "name": "Kings",
+    "record": "3-22"
+   },
+   "home": {
+    "name": "Pelicans",
+    "record": "8-20"
+   },
+   "tip": "7:00 PM",
+   "notes": "Simmons and Murray out for Sacramento, Mathurin and McGowens out for New Orleans. Two of the league's worst, skip."
   }
  ],
  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard and injuries JSON, official NBA injury report 4:15 PM ET snapshot, tiers.json, WebSearch"
+ "sources": "ESPN scoreboard and injuries API, official NBA injury report 12/18/26 4:15 PM ET, tiers.json"
 }
