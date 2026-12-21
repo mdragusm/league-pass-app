@@ -1,150 +1,150 @@
 {
- "date": "2026-12-20",
- "date_label": "Sunday, Dec 20",
- "generated_at": "2026-12-20T21:21:09Z",
- "push": "Spurs @ Pelicans 5/10 6:00 - Wemby shorthanded, should win comfortably\nThunder @ Hawks 6/10 6:00 - Both depleted, Hawks on back-to-back\nPistons @ Celtics 7:00 6/10 - Cade out, Boston heavily favored",
+ "date": "2026-12-21",
+ "date_label": "Monday, Dec 21",
+ "generated_at": "2026-12-21T21:21:21Z",
+ "push": "Bucks @ Spurs 3/10 7:00 - Wemby resting, Bucks gutted, easy win\nPacers @ Lakers 4/10 9:00 - Haliburton out, Lakers should cruise\nGrizzlies @ Pelicans 4/10 7:00 - Both banged up, spread is tight",
  "games": [
   {
-   "score": 6,
+   "score": 4,
    "spurs": false,
    "away": {
-    "name": "Thunder",
-    "record": "14-13"
+    "name": "Pacers",
+    "record": "12-16"
    },
    "home": {
-    "name": "Hawks",
-    "record": "17-10"
+    "name": "Lakers",
+    "record": "22-6"
    },
-   "tip": "6:00 PM",
-   "notes": "Holmgren, Caruso, Ajay Mitchell and Jalen Williams out for OKC, Jaylin Williams questionable; Jalen Johnson and McCollum out for Atlanta. SGA carries a patched-up Thunder against a Hawks team on a back-to-back, should be close."
+   "tip": "9:00 PM",
+   "notes": "Haliburton, Jackson and Sheppard out for Indiana, Thybulle questionable for LA. Pacers on a back-to-back, so the 22-6 Lakers should cruise, likely a comfortable win."
   },
   {
-   "score": 6,
+   "score": 4,
    "spurs": false,
    "away": {
-    "name": "Pistons",
-    "record": "16-11"
-   },
-   "home": {
-    "name": "Celtics",
-    "record": "20-8"
-   },
-   "tip": "7:00 PM",
-   "notes": "Cade Cunningham and Duren out for Detroit, Queta questionable for Boston. Without Cade the Pistons lose most of the fun, Celtics should handle it."
-  },
-  {
-   "score": 6,
-   "spurs": false,
-   "away": {
-    "name": "Rockets",
-    "record": "21-7"
-   },
-   "home": {
-    "name": "Raptors",
-    "record": "11-16"
-   },
-   "tip": "Underway",
-   "notes": "Rockets missing Steven Adams; Raptors without Barnes, Kawhi and Poeltl. Good Houston team against a short-handed young Toronto group, lean Rockets."
-  },
-  {
-   "score": 5,
-   "spurs": true,
-   "away": {
-    "name": "Spurs",
-    "record": "23-6"
+    "name": "Grizzlies",
+    "record": "19-11"
    },
    "home": {
     "name": "Pelicans",
-    "record": "8-21"
-   },
-   "tip": "6:00 PM",
-   "notes": "Fox, Keldon Johnson, Tobias Harris and Quaintance out for San Antonio; Mathurin and Matkovic out for New Orleans, Watford questionable. Wemby leads the Spurs against a bad Pelicans team, should win comfortably."
-  },
-  {
-   "score": 4,
-   "spurs": false,
-   "away": {
-    "name": "Warriors",
-    "record": "14-13"
-   },
-   "home": {
-    "name": "Bucks",
-    "record": "5-24"
+    "record": "8-22"
    },
    "tip": "7:00 PM",
-   "notes": "Curry and Melton questionable, Draymond and Butler out for Golden State; Turner, LeVert, Jaquez and Ament out for Milwaukee. Watch only if Curry plays, otherwise skip, likely a Warriors win."
+   "notes": "Boozer and Stewart questionable, Jackson, Jerome, Saunders out for Memphis; Mathurin out, Porter Jr. and Watford questionable for New Orleans. Both on back-to-backs, could be close but sloppy."
   },
   {
-   "score": 4,
-   "spurs": false,
+   "score": 3,
+   "spurs": true,
    "away": {
-    "name": "Suns",
-    "record": "13-14"
+    "name": "Bucks",
+    "record": "5-25"
    },
    "home": {
-    "name": "Grizzlies",
-    "record": "19-10"
+    "name": "Spurs",
+    "record": "24-6"
    },
-   "tip": "Underway",
-   "notes": "Dillon Brooks out for Phoenix. A good Memphis team against a middling Suns group, Grizzlies are the better side, not a must-watch."
+   "tip": "7:00 PM",
+   "notes": "Wemby resting, Fox, Vassell and Keldon Johnson out; Herro, Turner, Kuzma and LeVert out for Milwaukee. Spurs on a back-to-back but the Bucks are barely a roster, likely blowout anyway."
   },
   {
    "score": 3,
    "spurs": false,
    "away": {
-    "name": "Wizards",
-    "record": "10-18"
-   },
-   "home": {
-    "name": "Nets",
-    "record": "9-18"
-   },
-   "tip": "Underway",
-   "notes": "Washington missing Tre Johnson and Watkins; Brooklyn without Traore. Two bad young teams, only for Wizards prospect-watching."
-  },
-  {
-   "score": 2,
-   "spurs": false,
-   "away": {
-    "name": "Jazz",
-    "record": "7-22"
+    "name": "Knicks",
+    "record": "15-13"
    },
    "home": {
     "name": "Cavaliers",
-    "record": "11-17"
+    "record": "12-17"
    },
-   "tip": "5:00 PM",
-   "notes": "Peterson and Josh Green out for Utah. A slumping Cavs team against a bad Jazz team, likely lopsided and forgettable."
+   "tip": "6:00 PM",
+   "notes": "Brunson, McBride and Clarkson out for the defending champs, Watson questionable for Cleveland. Short-handed Knicks against a mid Cavs team, skippable."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "76ers",
+    "record": "19-9"
+   },
+   "home": {
+    "name": "Hornets",
+    "record": "9-18"
+   },
+   "tip": "6:00 PM",
+   "notes": "Embiid out for Philly, Knueppel out for Charlotte. Maxey and the Sixers should win, likely lopsided."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Trail Blazers",
+    "record": "17-11"
+   },
+   "home": {
+    "name": "Nets",
+    "record": "10-18"
+   },
+   "tip": "6:30 PM",
+   "notes": "Lillard and Sharpe out, Holiday questionable for Portland; Murphy III and Brown Jr. out for Brooklyn. Blazers' young group against a thin Nets team on a back-to-back, likely a Portland win."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Suns",
+    "record": "14-14"
+   },
+   "home": {
+    "name": "Timberwolves",
+    "record": "20-9"
+   },
+   "tip": "7:00 PM",
+   "notes": "Edwards and Beringer out for Minnesota; Brooks and Mark Williams out for Phoenix, Suns on a back-to-back. Two short-handed teams, not much to see."
   },
   {
    "score": 2,
    "spurs": false,
    "away": {
-    "name": "Kings",
-    "record": "4-22"
+    "name": "Bulls",
+    "record": "12-16"
    },
    "home": {
     "name": "Heat",
-    "record": "18-9"
+    "record": "19-9"
    },
-   "tip": "5:00 PM",
-   "notes": "Keegan Murray and Ben Simmons out for Sacramento. Miami against the 4-22 Kings, likely blowout, skip."
+   "tip": "6:30 PM",
+   "notes": "Caleb Wilson out, Claxton probable for Chicago; Wiggins questionable for Miami. Heat should handle a mid Bulls team, likely a dull one."
   },
   {
    "score": 2,
    "spurs": false,
    "away": {
-    "name": "Pacers",
-    "record": "11-16"
+    "name": "Nuggets",
+    "record": "14-12"
    },
    "home": {
     "name": "Clippers",
-    "record": "5-21"
+    "record": "5-22"
    },
-   "tip": "9:00 PM",
-   "notes": "Haliburton, Quenton Jackson and Sheppard out for Indiana, Braden Smith questionable; Gordon and Beal out for LA. Two bad, depleted teams, skip."
+   "tip": "9:30 PM",
+   "notes": "Garland and Beal out for the Clippers. Jokic is the only reason to tune in, and the Clippers are bad, so likely a blowout."
+  },
+  {
+   "score": 1,
+   "spurs": false,
+   "away": {
+    "name": "Kings",
+    "record": "4-23"
+   },
+   "home": {
+    "name": "Magic",
+    "record": "14-13"
+   },
+   "tip": "6:00 PM",
+   "notes": "Banchero and Wagner out for Orlando, Keegan Murray out for Sacramento. Two depleted teams, easily the worst game of the night."
   }
  ],
  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard and injuries JSON; official NBA injury report snapshot 12/20/26 4:15 PM ET; tiers.json"
+ "sources": "ESPN scoreboard, ESPN injuries, ESPN standings, tiers.json; official NBA injury report 4:15 PM ET snapshot"
 }
