@@ -1,9 +1,80 @@
 {
- "date": "2026-12-24",
- "date_label": "Thursday, Dec 24",
- "generated_at": "2026-12-24T21:20:49Z",
- "push": "No NBA games tonight. Next: Dec 25 (Christmas: Spurs @ Knicks, Sixers @ Lakers, Thunder @ Wolves)",
- "games": [],
- "tiers": "No games tonight; tiers unchanged from tiers.json | Tier moves: none",
- "sources": "ESPN scoreboard JSON (Dec 24 empty, Dec 25 has 5 games)"
+ "date": "2026-12-25",
+ "date_label": "Friday, Dec 25",
+ "generated_at": "2026-12-25T21:21:10.515304Z",
+ "push": "Spurs @ Knicks 8/10 11:00 - Finals rematch, Spurs won 93-91\n76ers @ Lakers 6/10 4:00 - LeBron faces old team, no Luka\nNuggets @ Warriors 6/10 9:30 - Jokic vs Curry, Curry questionable",
+ "games": [
+  {
+   "score": 8,
+   "spurs": true,
+   "away": {
+    "name": "Spurs",
+    "record": "27-6"
+   },
+   "home": {
+    "name": "Knicks",
+    "record": "15-16"
+   },
+   "tip": "Final",
+   "notes": "Fox and Keldon Johnson out for San Antonio, yet the Spurs edged the defending champion Knicks 93-91 in a Finals rematch. Played out as a tight one."
+  },
+  {
+   "score": 6,
+   "spurs": false,
+   "away": {
+    "name": "76ers",
+    "record": "19-11"
+   },
+   "home": {
+    "name": "Lakers",
+    "record": "23-7"
+   },
+   "tip": "4:00 PM",
+   "notes": "Luka Doncic out for LA, Embiid out for Philly. LeBron James (probable, back) faces his old team; should be close with both stars missing."
+  },
+  {
+   "score": 6,
+   "spurs": false,
+   "away": {
+    "name": "Nuggets",
+    "record": "16-12"
+   },
+   "home": {
+    "name": "Warriors",
+    "record": "15-15"
+   },
+   "tip": "9:30 PM",
+   "notes": "Curry questionable; Butler, Melton and Moody out. Denver without DeRozan and Hachimura. Jokic vs Curry is the draw, should be close if Curry plays."
+  },
+  {
+   "score": 5,
+   "spurs": false,
+   "away": {
+    "name": "Thunder",
+    "record": "16-14"
+   },
+   "home": {
+    "name": "Timberwolves",
+    "record": "21-10"
+   },
+   "tip": "7:00 PM",
+   "notes": "Edwards, Kuminga and Beringer out for Minnesota; Holmgren, Jalen Williams, Wallace and Mitchell out for OKC. Two banged-up contenders, watch for Shai if you want a reason."
+  },
+  {
+   "score": 2,
+   "spurs": false,
+   "away": {
+    "name": "Heat",
+    "record": "20-10"
+   },
+   "home": {
+    "name": "Celtics",
+    "record": "22-8"
+   },
+   "tip": "Underway",
+   "notes": "Celtics up big in the third quarter and Amari Williams out. Miami is a mid team and this is a blowout, skip."
+  }
+ ],
+ "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
+ "sources": "ESPN scoreboard and injuries API, official NBA injury report (Dec 25, 2026 04:15 PM ET), tiers.json"
 }
