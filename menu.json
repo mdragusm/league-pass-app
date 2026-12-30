@@ -1,136 +1,94 @@
 {
- "date": "2026-12-29",
- "date_label": "Tuesday, Dec 29",
- "generated_at": "2026-12-29T21:21:17Z",
- "push": "Spurs @ Grizzlies 7/10 19:00 - Wemby questionable, Spurs short-handed too\nRockets @ Lakers 8/10 21:30 - Luka questionable, contenders should battle\nHeat @ Mavericks 4/10 19:00 - Kyrie out, but tight spread",
+ "date": "2026-12-30",
+ "date_label": "Wednesday, Dec 30",
+ "generated_at": "2026-12-30T21:21:23Z",
+ "push": "Wizards @ Raptors 5/10 6:30 - Young teams, both missing key stars\nCeltics @ Bulls 4/10 7:00 - Celtics' 12-game streak, likely blowout\nRockets @ Warriors 4/10 9:00 - No Curry or Durant, Rockets back-to-back",
  "games": [
   {
-   "score": 8,
+   "score": 5,
    "spurs": false,
    "away": {
-    "name": "Rockets",
-    "record": "22-9"
+    "name": "Wizards",
+    "record": "12-21"
    },
    "home": {
-    "name": "Lakers",
-    "record": "24-8"
+    "name": "Raptors",
+    "record": "13-19"
    },
-   "tip": "9:30 PM",
-   "notes": "Luka questionable (quad), Eason questionable. Two real contenders at 24-8 and 22-9; should be close and the best game on the board."
-  },
-  {
-   "score": 7,
-   "spurs": true,
-   "away": {
-    "name": "Spurs",
-    "record": "28-6"
-   },
-   "home": {
-    "name": "Grizzlies",
-    "record": "22-12"
-   },
-   "tip": "7:00 PM",
-   "notes": "Wembanyama questionable (ankle); Fox and Keldon Johnson out. Memphis is missing Post, Jerome and GG Jackson. Spurs favored but Wemby's status decides how comfortable it is."
+   "tip": "6:30 PM",
+   "notes": "Barnes and Kawhi out for Toronto, Quickley questionable; Anthony Davis and Kyshawn George out for Washington. Two young teams short on stars, should be close but thin."
   },
   {
    "score": 4,
    "spurs": false,
    "away": {
-    "name": "Heat",
-    "record": "20-12"
+    "name": "Celtics",
+    "record": "24-8"
    },
    "home": {
-    "name": "Mavericks",
-    "record": "19-11"
+    "name": "Bulls",
+    "record": "13-19"
    },
    "tip": "7:00 PM",
-   "notes": "Kyrie, P.J. Washington and Lively out for Dallas. Mid Heat against a depleted young Mavs team; should be close but light on star power."
+   "notes": "Bulls have Claxton and Zach Collins probable. Boston rides a 12-game win streak, which is the only hook; likely blowout."
+  },
+  {
+   "score": 4,
+   "spurs": false,
+   "away": {
+    "name": "Rockets",
+    "record": "22-10"
+   },
+   "home": {
+    "name": "Warriors",
+    "record": "16-17"
+   },
+   "tip": "9:00 PM",
+   "notes": "Curry, Butler, Green and Porzingis out for Golden State; Durant and VanVleet out for Houston, Sengun questionable. Rockets are on a back-to-back, but should still win."
+  },
+  {
+   "score": 3,
+   "spurs": false,
+   "away": {
+    "name": "Knicks",
+    "record": "16-16"
+   },
+   "home": {
+    "name": "Jazz",
+    "record": "9-24"
+   },
+   "tip": "8:00 PM",
+   "notes": "McBride out for New York, Jazz without Nurkic and Josh Green. The defending champs are mediocre this year and Utah is tanking; likely a Knicks win, little to see."
   },
   {
    "score": 3,
    "spurs": false,
    "away": {
     "name": "76ers",
-    "record": "21-11"
+    "record": "22-11"
    },
    "home": {
-    "name": "Kings",
-    "record": "4-26"
+    "name": "Suns",
+    "record": "16-16"
    },
-   "tip": "9:00 PM",
-   "notes": "Embiid and LeBron questionable, Jaylen Brown out. Sixers are a contender against a 4-26 Kings team missing Keegan Murray; likely lopsided."
+   "tip": "8:00 PM",
+   "notes": "LeBron and Embiid both out for Philadelphia on the second night of a back-to-back; Brooks out for Phoenix. A depleted Sixers team that is the better side, but no reason to stay up."
   },
   {
    "score": 3,
    "spurs": false,
    "away": {
-    "name": "Nets",
-    "record": "12-20"
+    "name": "Pelicans",
+    "record": "8-26"
    },
    "home": {
-    "name": "Trail Blazers",
-    "record": "17-15"
-   },
-   "tip": "9:00 PM",
-   "notes": "Clingan questionable, Sharpe out for Portland. Young Blazers against a bad Nets team; a likely comfortable home win."
-  },
-  {
-   "score": 2,
-   "spurs": false,
-   "away": {
-    "name": "Bucks",
-    "record": "5-28"
-   },
-   "home": {
-    "name": "Thunder",
-    "record": "18-14"
-   },
-   "tip": "7:00 PM",
-   "notes": "Turner, Kuzma, Rollins and Jaquez out for Milwaukee; Thunder missing Holmgren and Jalen Williams. Likely blowout, skip."
-  },
-  {
-   "score": 2,
-   "spurs": false,
-   "away": {
-    "name": "Magic",
-    "record": "17-14"
-   },
-   "home": {
-    "name": "Hornets",
-    "record": "13-18"
+    "name": "Pistons",
+    "record": "19-13"
    },
    "tip": "6:00 PM",
-   "notes": "Banchero and Wagner out for Orlando, Knueppel and Coby White out for Charlotte. Two middling teams without their stars."
-  },
-  {
-   "score": 2,
-   "spurs": false,
-   "away": {
-    "name": "Bulls",
-    "record": "13-18"
-   },
-   "home": {
-    "name": "Hawks",
-    "record": "18-13"
-   },
-   "tip": "6:00 PM",
-   "notes": "Zach Collins questionable; Jalen Johnson out for Atlanta. Two middling teams, nothing here."
-  },
-  {
-   "score": 1,
-   "spurs": false,
-   "away": {
-    "name": "Clippers",
-    "record": "6-25"
-   },
-   "home": {
-    "name": "Pacers",
-    "record": "14-18"
-   },
-   "tip": "6:00 PM",
-   "notes": "Garland doubtful, Haliburton out. Bad Clippers at a banged-up Pacers team; skip."
+   "notes": "Cade Cunningham and John Collins out for Detroit, Duren questionable. Pelicans are on an eight-game skid, so Detroit should still win comfortably."
   }
  ],
  "tiers": "Contender: Spurs, Thunder, Knicks, 76ers, Celtics, Lakers, Rockets, Timberwolves, Warriors | Young & fun: Pistons, Mavericks, Raptors, Trail Blazers, Grizzlies, Wizards | Mid: Cavaliers, Heat, Pacers, Nuggets, Hawks, Magic | Tanking or boring: Bulls, Bucks, Kings, Clippers, Pelicans, Suns, Hornets, Nets, Jazz | Tier moves: none",
- "sources": "ESPN scoreboard, ESPN injuries, official NBA injury report (12/29/26 04:15 PM ET snapshot), tiers.json"
+ "sources": "ESPN scoreboard, standings and injuries JSON; official NBA injury report 12/30/26 04:15 PM ET; WebSearch (LeBron status); tiers.json"
 }
